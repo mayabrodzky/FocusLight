@@ -1,0 +1,1 @@
+source "$BR2_EXTERNAL_FOCUSLIGHT_PATH/package/focuslight/Config.in"

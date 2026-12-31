@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<focuslight>
+    <timer focus_s="1500" break_s="300"/>
+    <button debounce_ms="30" reset_ms="2000"/>
+    <buzzer short_ms="200" long_ms="1000" gap_ms="200"/>
+    <led min_duty_pct="15" update_ms="1000" pause_blink_ms="500"/>
+</focuslight>
